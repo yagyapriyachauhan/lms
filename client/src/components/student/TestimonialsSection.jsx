@@ -1,9 +1,20 @@
 import React from 'react'
+import { dummyTestimonial } from '../../assets/assets'
 
 const TestimonialsSection = () => {
   return (  
-    <div>
-      <h1>Testimonials Section ha student ka</h1>
+    <div className='pb-14 px-8 md:px-0'>
+      <h2 className='text-3xl font-medium text-gray-800'>Testimonials</h2>
+      <p className='md:text-base text-gray-500 mt-3'>Hear from the learners as they share their journeys of transformation,
+        success,and how our  <br/> platform has made a differnece in their lives.
+      </p> 
+      <div>
+        {dummyTestimonial.map((testimonial,index)=>(
+          <div>
+            
+          </div>
+        ))}
+        </div> 
     </div>
   )
 }
